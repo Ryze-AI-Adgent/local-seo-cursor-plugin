@@ -1,0 +1,46 @@
+{
+  "id": "P05",
+  "title": "Review nearby Maps results",
+  "prompt": "Compare nearby bike shops.",
+  "left_title": "Google Maps manually",
+  "right_title": "Cursor + Ryze AI",
+  "left_steps": [
+    "Choose a city and search term",
+    "Open the local results",
+    "Record the compared results"
+  ],
+  "right_steps": [
+    "Set up the Local SEO plugin",
+    "Ask for the same city and search term"
+  ],
+  "left_note": "Fictional search and businesses.",
+  "right_note": "Documented local search route. Sample ranks.",
+  "right_kind": "documented",
+  "result_title": "Bike shops · sample local results",
+  "rows": [
+    [
+      "1",
+      "Acme Bikes"
+    ],
+    [
+      "2",
+      "North Cycles"
+    ],
+    [
+      "3",
+      "West Wheels"
+    ]
+  ],
+  "evidence": "README.md; .cursor-plugin/plugin.json; mcp.json",
+  "icon": "logo-sq.png",
+  "left_action": "manual",
+  "files": [],
+  "left_origin": "Google Maps",
+  "left_target": "Search in selected city",
+  "left_button": "Review local results",
+  "right_actor": "Cursor",
+  "right_state": "Local SEO plugin connected",
+  "right_button": "Search same city",
+  "right_progress": "Reviewing sample map results…",
+  "right_done": "3 sample local results"
+}
