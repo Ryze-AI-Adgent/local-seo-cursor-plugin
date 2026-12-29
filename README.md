@@ -11,28 +11,26 @@
 
 <h1 align="center">Local SEO by Ryze AI - Cursor Plugin</h1>
 
-<p align="center">Use Cursor to check Google Maps rankings, find local competitors, and review Google Business Profile performance. Start with a keyword and a location, or connect an account to see its reports.</p>
+<p align="center">Use Cursor to manage your Google Business Profile and read its performance next to Google Analytics and Google Ads. Connect an account to get started.</p>
 
-<p align="center"><a href="#workflow-preview">Workflow preview</a> · <a href="#install">Install</a> · <a href="#related-ryze-repositories">Related repositories</a> · <a href="#license">License</a></p>
+<p align="center"><a href="#what-changes-with-ryze">What changes with Ryze</a> · <a href="#install">Install</a> · <a href="#related-ryze-repositories">Related repositories</a> · <a href="#license">License</a></p>
 
 <p align="center">
   <a href="https://www.get-ryze.ai/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ryze-local-seo-cursor-plugin&amp;utm_content=readme_badge"><img alt="Ryze AI" src="https://img.shields.io/badge/Ryze_AI-FF6B35"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16a34a"></a>
 </p>
 
-## Workflow preview
-
-<p align="center"><img src="assets/features/skill-and-ryze.gif" width="1280" height="640" alt="Local SEO by Ryze AI - Cursor Plugin workflow comparison"></p>
+## What changes with Ryze
 
 | Capability | Without [Ryze](https://www.get-ryze.ai/) | With [Ryze](https://www.get-ryze.ai/) |
 | --- | :---: | :---: |
-| Review local listings and competitors | ✅ | ✅ |
+| Review your own listing details | ✅ | ✅ |
 | Review public customer reviews | ✅ | ✅ |
-| Look up Maps rankings for a keyword at a specified point directly from Cursor | ❌ | ✅ |
+| Reply to reviews and publish posts on a connected Google Business Profile from Cursor | ❌ | ✅ |
 | Pull performance data for a connected Google Business Profile from Cursor | ❌ | ✅ |
 | Read authorized GA4 or Google Ads reports alongside listing data in the same chat | ❌ | ✅ |
 
-You can review listings and public reviews directly, or [connect Ryze in Cursor](https://www.get-ryze.ai/developers) to bring profile data and Maps rankings into chat.
+You can review listings and public reviews directly, or [connect Ryze in Cursor](https://www.get-ryze.ai/developers) to bring your profile data into chat.
 
 ## Install
 
@@ -59,9 +57,8 @@ You can connect accounts before you choose a [Ryze AI](https://www.get-ryze.ai/)
 ## What you can do
 
 - **Google Business Profile**: read the listing, reviews and replies, posts, photos, attributes, daily Search and Maps performance and the search terms that showed it; reply to reviews, publish or delete posts, add photos, update hours, categories, description and attributes.
-- **Local search research (DataForSEO)**: Google Maps rankings for any keyword in a city or at an exact point, the results page with the local pack, nearby competitors by category, keyword volume and ideas, ranked keywords, organic competitors and backlinks. No account connection needed.
-- **Google Analytics**: GA4 reports, traffic by channel, landing pages and key events.
-- **Google Ads**: account summaries, GAQL reports, keyword ideas, recommendations and campaign changes.
+- **Google Analytics** (read-only): GA4 reports, traffic by channel, landing pages and key events.
+- **Google Ads** (read-only): account summaries, GAQL reports, keyword ideas and recommendations.
 
 To see a platform’s account tools, connect the platform in [Ryze](https://www.get-ryze.ai/).
 
